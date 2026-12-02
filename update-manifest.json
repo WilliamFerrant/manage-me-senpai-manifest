@@ -1,7 +1,7 @@
 {
-    "version":  "1.4.0",
+    "version":  "1.4.1",
     "channel":  "stable",
-    "built_at_utc":  "2026-12-02T05:14:44Z",
-    "download_url":  "https://raw.githubusercontent.com/WilliamFerrant/manage-me-senpai-manifest/main/releases/1.4.0/Manage-Me-Senpai-portable-1.4.0.zip",
-    "notes":  "Package portable WPF GitHub 1.4.0"
+    "built_at_utc":  "2026-12-02T05:34:53Z",
+    "download_url":  "https://raw.githubusercontent.com/WilliamFerrant/manage-me-senpai-manifest/main/releases/1.4.1/Manage-Me-Senpai-portable-1.4.1.zip",
+    "notes":  "Package portable WPF GitHub 1.4.1"
 }
